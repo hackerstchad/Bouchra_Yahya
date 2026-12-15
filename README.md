@@ -4,8 +4,7 @@
 <h1 align="center">🌟 Bouchra Yahya 🌟</h1>
 <h2 align="center">📘 الدليل الشامل والاحترافي لتعلّم اللغة الفرنسية من الصفر إلى الاحتراف (A → Z)</h2>
 
-<img width="832" height="1248" alt="OIG4" src="https://github.com/user-attachments/assets/6932c48d-607f-4bbf-a99f-406aef02fef9" />
-
+<img width="832" height="962" alt="OIG4" src="https://github.com/user-attachments/assets/c231b4ba-a1f4-4be4-bc57-d7d60ae1e594" />
 
 
 <p align="center">
