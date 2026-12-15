@@ -1,5 +1,8 @@
 <div dir="rtl" align="right">
 
+<img width="1248" height="832" alt="OIG4 (2)" src="https://github.com/user-attachments/assets/571ac12c-2806-4b4b-ba74-3b0bcf972080" />
+
+
 <h1 align="center">🌟 Bouchra Yahya 🌟</h1>
 <h2 align="center">📘 الدليل الشامل والاحترافي لتعلّم اللغة الفرنسية من الصفر إلى الاحتراف (A → Z)</h2>
 
